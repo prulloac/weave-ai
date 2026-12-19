@@ -39,7 +39,8 @@ accepts `-Version`, `-BinDir` and `-NoPath`.
 
 `go install github.com/prulloac/weave-ai@latest` is also available for Go users, and every release
 includes downloadable archives. Put the binary on `$PATH` or in `<bundle>/.weave/bin/`; a
-bundle-local binary wins over `$PATH`.
+bundle-local binary wins over `$PATH` and must be trusted first with
+`weave extensions trust ai <bundle>`.
 
 ## Use
 
